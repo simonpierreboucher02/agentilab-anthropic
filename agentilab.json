@@ -1,0 +1,46 @@
+{
+  "id": "anthropic",
+  "name": "Anthropic (Claude)",
+  "description": "Anthropic's Claude API: the Messages API for chat, tool use, vision, extended thinking, and prompt caching across the Claude model family (Opus, Sonnet, Haiku), plus token counting, model listing, message batches, and the Files API.",
+  "website": "https://anthropic.com",
+  "docsUrl": "https://docs.anthropic.com/en/api",
+  "categories": [
+    "AI Model Providers"
+  ],
+  "tags": [
+    "llm",
+    "claude",
+    "messages",
+    "tool-use",
+    "vision",
+    "thinking",
+    "prompt-caching",
+    "agents"
+  ],
+  "auth": "API key \u2014 x-api-key header, plus required anthropic-version header (2023-06-01).",
+  "pricing": "Usage-based, billed per input/output token by model",
+  "docs": {
+    "api": true,
+    "mcp": true,
+    "skill": true
+  },
+  "mcpTools": [
+    "anthropic_messages",
+    "anthropic_count_tokens",
+    "anthropic_models",
+    "anthropic_request"
+  ],
+  "envVars": [
+    "ANTHROPIC_API_KEY"
+  ],
+  "featured_files": [
+    "api-docs/README.md",
+    "api-docs/02-api-reference/01-messages.md",
+    "api-docs/02-api-reference/02-tool-use.md",
+    "mcp/README.md",
+    "mcp/docs/03-tools-reference.md",
+    "skill/SKILL.md"
+  ],
+  "fetch_base_url": "https://www.agentilab.ai/fetch/anthropic",
+  "logo": "/logos/providers/anthropic.png"
+}
